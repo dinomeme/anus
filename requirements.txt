@@ -1,0 +1,8 @@
+numpy==2.5.5
+opencv-contrib-python==5.1.0.95
+Pillow==13.0.0
+mediapipe==1.2.3
+matplotlib==3.11.2
+scipy==1.18.0
+onnxruntime==1.32.0
+windows-capture==2.0.1

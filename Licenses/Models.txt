@@ -1,0 +1,27 @@
+Ultralytics YOLO26n, ONNX, COCO object detection
+Copyright Ultralytics
+License: AGPL-3.0; see Ultralytics-AGPL-3.0.txt.
+Asset: https://github.com/ultralytics/assets/releases/download/v8.4.0/yolo26n.onnx
+SHA-256: 2e947b787d9e787b93a16772a5f55b1d4d8c4d86f53146149c5d6a642442d6f7
+
+MediaPipe Pose Landmarker Lite, Float16, version 1
+License: Apache 2.0; see MediaPipe-LICENSE.txt.
+Model card: https://huggingface.co/litert-community/MediaPipe-PoseLandmarker-Lite
+SHA-256: 59929e1d1ee95287735ddd833b19cf4ac46d29bc7afddbF6753c459690d574a
+
+MediaPipe Image Embedder MobileNet V3 Small, Float32, version 1
+Model guide: https://developers.google.com/edge/mediapipe/solutions/vision/image_embedder
+Model: https://storage.googleapis.com/mediapipe-models/image_embedder/mobilenet_v3_small/float32/1/mobilenet_v3_small.tflite
+SHA-256: bbbb4c51a55a53905af1daec995ca1aaae355046f8839bb8c9f5ce9271394bc40
+ 
+Ultralytics YOLO26n-ReID, ONNX, trained on MSMT17-v1
+Copyright Ultralytics
+License: AGPL-3.0; see Ultralytics-AGPL-3.0.txt.
+Asset: https://github.com/ultralytics/assets/releases/download/v8.4.0/yolo26n-reid.onnx
+SHA-256: 8529c383197ae4c468eda535d1b165f8b4162cf17bf5fbcff49c7cb6455bc0bb
+
+Constructelligence Construction Site Safety Hazards v0.3
+File: buildvision-hazards-v0.3.onnx
+License declared by the model author: AGPL-3.0 (see Ultralytics-AGPL-3.0.txt).
+Source and attribution: https://huggingface.co/constructelligence/construction-site-safety-hazards/tree/79673cff5a8bb249fc8ec9cca3daa19e2ef95191
+SHA-256: 55f4dd2f53158eac4ff093d938b9fbda80c99454a03672145bbc36f539988249
